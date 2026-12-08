@@ -185,7 +185,7 @@
       "publicationState": "due",
       "lastProbe": {
         "url": "https://shaparak.ir",
-        "at": "2026-12-04T06:13:52.105Z",
+        "at": "2026-12-08T17:00:53.251Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -232,7 +232,7 @@
       "publicationState": "current",
       "lastProbe": {
         "url": "https://www.shaparak.ir/docs/terms",
-        "at": "2026-12-04T06:14:02.600Z",
+        "at": "2026-12-08T17:01:03.743Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -275,7 +275,7 @@
       "publicationState": "current",
       "lastProbe": {
         "url": "https://www.shaparak.ir",
-        "at": "2026-12-04T06:14:13.093Z",
+        "at": "2026-12-08T17:01:14.236Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -327,24 +327,24 @@
       "publicationState": "current",
       "lastProbe": {
         "url": "https://www.cbi.ir",
-        "at": "2026-12-04T06:14:23.588Z",
+        "at": "2026-12-08T17:01:24.730Z",
         "status": "ok",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8",
         "etag": null,
         "lastModified": null,
-        "hash": "fb3b4ff99e0350bb",
+        "hash": "95686b3b03ea283b",
         "title": "صفحه نخست",
-        "bytes": 89484,
+        "bytes": 90235,
         "signals": [
           "گزارش اقتصادی",
           "بخشنامه"
         ],
         "error": null
       },
-      "previousHash": "3565365f9f53f733",
+      "previousHash": "fb3b4ff99e0350bb",
       "pendingHumanReview": true,
-      "reviewReason": "اثرانگشت صفحه از 3565365f9f53f733 به fb3b4ff99e0350bb تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
+      "reviewReason": "اثرانگشت صفحه از fb3b4ff99e0350bb به 95686b3b03ea283b تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
     },
     {
       "id": "cbi-reserve-lending",
@@ -374,22 +374,22 @@
       "publicationState": "current",
       "lastProbe": {
         "url": "https://www.cbi.ir",
-        "at": "2026-12-04T06:14:24.588Z",
+        "at": "2026-12-08T17:01:27.993Z",
         "status": "ok",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8",
         "etag": null,
         "lastModified": null,
-        "hash": "097da327cdd4a3a8",
+        "hash": "f8472824f7c83ae8",
         "title": "صفحه نخست",
-        "bytes": 89484,
+        "bytes": 90235,
         "signals": [
           "گزارش اقتصادی",
           "بخشنامه"
         ],
         "error": null
       },
-      "previousHash": "ee6e417dcdc8eb35",
+      "previousHash": "097da327cdd4a3a8",
       "pendingHumanReview": false,
       "reviewReason": null
     },
@@ -428,7 +428,7 @@
       "publicationState": "current",
       "lastProbe": {
         "url": "https://tax.gov.ir",
-        "at": "2026-12-04T06:14:35.264Z",
+        "at": "2026-12-08T17:01:38.484Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -472,7 +472,7 @@
       "publicationState": "current",
       "lastProbe": {
         "url": "https://www.amar.org.ir",
-        "at": "2026-12-04T06:14:45.759Z",
+        "at": "2026-12-08T17:01:48.978Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -516,7 +516,7 @@
       "publicationState": "current",
       "lastProbe": {
         "url": "https://www.iranianasnaf.ir",
-        "at": "2026-12-04T06:14:46.434Z",
+        "at": "2026-12-08T17:01:49.967Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -562,7 +562,7 @@
       "publicationState": "current",
       "lastProbe": {
         "url": "https://tax.gov.ir",
-        "at": "2026-12-04T06:15:07.249Z",
+        "at": "2026-12-08T17:02:10.466Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -609,7 +609,7 @@
       "publicationState": "current",
       "lastProbe": {
         "url": "internal://bank/pos-metrics",
-        "at": "2026-12-04T06:15:17.742Z",
+        "at": "2026-12-08T17:02:20.961Z",
         "status": "skipped",
         "httpStatus": null,
         "contentType": null,
@@ -652,7 +652,7 @@
       "publicationState": "current",
       "lastProbe": {
         "url": "internal://bank/casa-float",
-        "at": "2026-12-04T06:15:17.742Z",
+        "at": "2026-12-08T17:02:20.961Z",
         "status": "skipped",
         "httpStatus": null,
         "contentType": null,
@@ -700,21 +700,21 @@
       "publicationState": "due",
       "lastProbe": {
         "url": "https://www.ecoiran.com",
-        "at": "2026-12-04T06:15:17.742Z",
+        "at": "2026-12-08T17:02:20.961Z",
         "status": "ok",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8",
         "etag": null,
-        "lastModified": "Fri, 04 Dec 2026 06:15:20 +0000",
-        "hash": "081f6e78d457ae19",
+        "lastModified": "Tue, 08 Dec 2026 17:01:23 +0000",
+        "hash": "3a51ad3df268caf5",
         "title": "اکوایران | تصویر اقتصاد ایران",
-        "bytes": 531882,
+        "bytes": 537237,
         "signals": [],
         "error": null
       },
-      "previousHash": "d8039e2d1f0f5cab",
+      "previousHash": "081f6e78d457ae19",
       "pendingHumanReview": true,
-      "reviewReason": "اثرانگشت صفحه از d8039e2d1f0f5cab به 081f6e78d457ae19 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
+      "reviewReason": "اثرانگشت صفحه از 081f6e78d457ae19 به 3a51ad3df268caf5 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
     }
   ],
   "taxonomy": [
@@ -1164,6 +1164,20 @@
   },
   "changelog": [
     {
+      "at": "2026-12-08T17:02:25.450Z",
+      "jalali": "۱۷ آذر ۱۴۰۵",
+      "kind": "review",
+      "title": "پلکان کارمزد خرید کارتی بانک مرکزی",
+      "detail": "اثرانگشت صفحه از fb3b4ff99e0350bb به 95686b3b03ea283b تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
+    },
+    {
+      "at": "2026-12-08T17:02:25.450Z",
+      "jalali": "۱۷ آذر ۱۴۰۵",
+      "kind": "review",
+      "title": "آینه خبری کشف انتشار گزارش شاپرک",
+      "detail": "اثرانگشت صفحه از 081f6e78d457ae19 به 3a51ad3df268caf5 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
+    },
+    {
       "at": "2026-12-04T06:15:20.681Z",
       "jalali": "۱۳ آذر ۱۴۰۵",
       "kind": "review",
@@ -1232,20 +1246,6 @@
       "kind": "review",
       "title": "آینه خبری کشف انتشار گزارش شاپرک",
       "detail": "اثرانگشت صفحه از 470cd1f026b86d5e به d5493a603823e84f تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
-    },
-    {
-      "at": "2026-11-03T12:58:36.872Z",
-      "jalali": "۱۲ آبان ۱۴۰۵",
-      "kind": "review",
-      "title": "پلکان کارمزد خرید کارتی بانک مرکزی",
-      "detail": "اثرانگشت صفحه از 918cbda518ce43d2 به 5b8dc212d9eb2bdd تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
-    },
-    {
-      "at": "2026-11-03T12:58:36.872Z",
-      "jalali": "۱۲ آبان ۱۴۰۵",
-      "kind": "review",
-      "title": "آینه خبری کشف انتشار گزارش شاپرک",
-      "detail": "اثرانگشت صفحه از 1be9ed2ef3d2619d به 470cd1f026b86d5e تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
     }
   ],
   "alerts": [
@@ -1259,13 +1259,13 @@
       "code": "REVIEW_cbi-pos-fee",
       "severity": "warning",
       "title": "بازبینی انسانی: پلکان کارمزد خرید کارتی بانک مرکزی",
-      "detail": "اثرانگشت صفحه از 3565365f9f53f733 به fb3b4ff99e0350bb تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
+      "detail": "اثرانگشت صفحه از fb3b4ff99e0350bb به 95686b3b03ea283b تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
     },
     {
       "code": "REVIEW_shaparak-news-mirror",
       "severity": "warning",
       "title": "بازبینی انسانی: آینه خبری کشف انتشار گزارش شاپرک",
-      "detail": "اثرانگشت صفحه از d8039e2d1f0f5cab به 081f6e78d457ae19 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
+      "detail": "اثرانگشت صفحه از 081f6e78d457ae19 به 3a51ad3df268caf5 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
     },
     {
       "code": "PUBLICATION_WINDOW_OPEN",
@@ -1274,7 +1274,7 @@
       "detail": "گزارش اقتصادی ماهانه شاپرک (آبان ۱۴۰۵)؛ آینه خبری کشف انتشار گزارش شاپرک (آبان ۱۴۰۵)"
     }
   ],
-  "generatedAt": "2026-12-04T06:15:20.681Z",
-  "jalaliGenerated": "۱۳ آذر ۱۴۰۵",
-  "contentFingerprint": "GBI-ΠBank-1.8.0::1405-05::0.23::0.0002::shaparak-monthly:unreachable:due|shaparak-terms:unreachable:current|shaparak-mcc:unreachable:current|cbi-pos-fee:fb3b4ff99e0350bb:current|cbi-reserve-lending:097da327cdd4a3a8:current|inta-coefficients:unreachable:current|isic-amar:unreachable:current|chamber-guilds:unreachable:current|tax-moodian:unreachable:current|bank-internal-pos:skipped:current|bank-casa-float:skipped:current|shaparak-news-mirror:081f6e78d457ae19:due::مرداد ۱۴۰۵: رشد مبلغ شبکه شاپرک"
+  "generatedAt": "2026-12-08T17:02:25.450Z",
+  "jalaliGenerated": "۱۷ آذر ۱۴۰۵",
+  "contentFingerprint": "GBI-ΠBank-1.8.0::1405-05::0.23::0.0002::shaparak-monthly:unreachable:due|shaparak-terms:unreachable:current|shaparak-mcc:unreachable:current|cbi-pos-fee:95686b3b03ea283b:current|cbi-reserve-lending:f8472824f7c83ae8:current|inta-coefficients:unreachable:current|isic-amar:unreachable:current|chamber-guilds:unreachable:current|tax-moodian:unreachable:current|bank-internal-pos:skipped:current|bank-casa-float:skipped:current|shaparak-news-mirror:3a51ad3df268caf5:due::مرداد ۱۴۰۵: رشد مبلغ شبکه شاپرک"
 }
