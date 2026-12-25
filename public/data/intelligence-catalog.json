@@ -24,7 +24,7 @@
   },
   "publication": {
     "asOfPeriod": "1405-05",
-    "nextWatchIso": "2026-12-23T05:30:00.000Z",
+    "nextWatchIso": "2026-12-29T05:30:00.000Z",
     "windows": [
       {
         "sourceId": "shaparak-monthly",
@@ -32,16 +32,16 @@
         "cadence": "monthly",
         "expectedPeriod": "1405-08",
         "expectedPeriodLabel": "آبان ۱۴۰۵",
-        "state": "due",
+        "state": "waiting",
         "lagDays": 12,
-        "note": "موعد گزارش آبان ۱۴۰۵ گذشته است؛ اگر اثرانگشت صفحه عوض نشده باشد منبع را دستی بررسی کنید."
+        "note": "گزارش آذر ۱۴۰۵ معمولاً از روز 12 این ماه منتشر می‌شود."
       },
       {
         "sourceId": "shaparak-terms",
         "name": "اصطلاحات و تعریف پذیرنده شاپرک",
         "cadence": "on-change",
-        "expectedPeriod": "1405-09",
-        "expectedPeriodLabel": "آذر ۱۴۰۵",
+        "expectedPeriod": "1405-10",
+        "expectedPeriodLabel": "دی ۱۴۰۵",
         "state": "current",
         "lagDays": 0,
         "note": "منبع رویدادی است؛ فقط وقتی صفحه عوض شود هشدار بازبینی می‌آید."
@@ -50,8 +50,8 @@
         "sourceId": "shaparak-mcc",
         "name": "کد MCC رسته پذیرنده",
         "cadence": "on-change",
-        "expectedPeriod": "1405-09",
-        "expectedPeriodLabel": "آذر ۱۴۰۵",
+        "expectedPeriod": "1405-10",
+        "expectedPeriodLabel": "دی ۱۴۰۵",
         "state": "current",
         "lagDays": 0,
         "note": "منبع رویدادی است؛ فقط وقتی صفحه عوض شود هشدار بازبینی می‌آید."
@@ -60,8 +60,8 @@
         "sourceId": "cbi-pos-fee",
         "name": "پلکان کارمزد خرید کارتی بانک مرکزی",
         "cadence": "on-change",
-        "expectedPeriod": "1405-09",
-        "expectedPeriodLabel": "آذر ۱۴۰۵",
+        "expectedPeriod": "1405-10",
+        "expectedPeriodLabel": "دی ۱۴۰۵",
         "state": "current",
         "lagDays": 0,
         "note": "منبع رویدادی است؛ فقط وقتی صفحه عوض شود هشدار بازبینی می‌آید."
@@ -70,8 +70,8 @@
         "sourceId": "cbi-reserve-lending",
         "name": "نرخ تسهیلات و نسبت سپرده قانونی",
         "cadence": "on-change",
-        "expectedPeriod": "1405-09",
-        "expectedPeriodLabel": "آذر ۱۴۰۵",
+        "expectedPeriod": "1405-10",
+        "expectedPeriodLabel": "دی ۱۴۰۵",
         "state": "current",
         "lagDays": 0,
         "note": "منبع رویدادی است؛ فقط وقتی صفحه عوض شود هشدار بازبینی می‌آید."
@@ -90,8 +90,8 @@
         "sourceId": "isic-amar",
         "name": "طبقه‌بندی استاندارد فعالیت‌های اقتصادی (ISIC)",
         "cadence": "on-change",
-        "expectedPeriod": "1405-09",
-        "expectedPeriodLabel": "آذر ۱۴۰۵",
+        "expectedPeriod": "1405-10",
+        "expectedPeriodLabel": "دی ۱۴۰۵",
         "state": "current",
         "lagDays": 0,
         "note": "منبع رویدادی است؛ فقط وقتی صفحه عوض شود هشدار بازبینی می‌آید."
@@ -100,8 +100,8 @@
         "sourceId": "chamber-guilds",
         "name": "رسته‌بندی اتاق اصناف ایران",
         "cadence": "on-change",
-        "expectedPeriod": "1405-09",
-        "expectedPeriodLabel": "آذر ۱۴۰۵",
+        "expectedPeriod": "1405-10",
+        "expectedPeriodLabel": "دی ۱۴۰۵",
         "state": "current",
         "lagDays": 0,
         "note": "منبع رویدادی است؛ فقط وقتی صفحه عوض شود هشدار بازبینی می‌آید."
@@ -110,8 +110,8 @@
         "sourceId": "tax-moodian",
         "name": "سامانه مؤدیان (اتصال پایانه)",
         "cadence": "continuous",
-        "expectedPeriod": "1405-09",
-        "expectedPeriodLabel": "آذر ۱۴۰۵",
+        "expectedPeriod": "1405-10",
+        "expectedPeriodLabel": "دی ۱۴۰۵",
         "state": "current",
         "lagDays": 0,
         "note": "منبع پیوسته است؛ جاب فقط در دسترس‌بودن را ثبت می‌کند."
@@ -120,21 +120,21 @@
         "sourceId": "bank-internal-pos",
         "name": "پایش ماهانه پایانه و تراکنش شعبه",
         "cadence": "monthly",
-        "expectedPeriod": "1405-08",
-        "expectedPeriodLabel": "آبان ۱۴۰۵",
-        "state": "current",
+        "expectedPeriod": "1405-09",
+        "expectedPeriodLabel": "آذر ۱۴۰۵",
+        "state": "due",
         "lagDays": 3,
-        "note": "موعد گزارش آبان ۱۴۰۵ گذشته است؛ اگر اثرانگشت صفحه عوض نشده باشد منبع را دستی بررسی کنید."
+        "note": "پنجره واکشی گزارش آذر ۱۴۰۵ باز است."
       },
       {
         "sourceId": "bank-casa-float",
         "name": "مانده روزانه حساب جاری پذیرنده (CASA)",
         "cadence": "monthly",
-        "expectedPeriod": "1405-08",
-        "expectedPeriodLabel": "آبان ۱۴۰۵",
-        "state": "current",
+        "expectedPeriod": "1405-09",
+        "expectedPeriodLabel": "آذر ۱۴۰۵",
+        "state": "due",
         "lagDays": 2,
-        "note": "موعد گزارش آبان ۱۴۰۵ گذشته است؛ اگر اثرانگشت صفحه عوض نشده باشد منبع را دستی بررسی کنید."
+        "note": "پنجره واکشی گزارش آذر ۱۴۰۵ باز است."
       },
       {
         "sourceId": "shaparak-news-mirror",
@@ -142,9 +142,9 @@
         "cadence": "monthly",
         "expectedPeriod": "1405-08",
         "expectedPeriodLabel": "آبان ۱۴۰۵",
-        "state": "due",
+        "state": "waiting",
         "lagDays": 10,
-        "note": "موعد گزارش آبان ۱۴۰۵ گذشته است؛ اگر اثرانگشت صفحه عوض نشده باشد منبع را دستی بررسی کنید."
+        "note": "گزارش آذر ۱۴۰۵ معمولاً از روز 10 این ماه منتشر می‌شود."
       }
     ]
   },
@@ -182,10 +182,10 @@
       "limitation": "سایت شاپرک API عمومی پایدار ندارد و اغلب به‌صورت PDF منتشر می‌شود؛ از رانرهای خارج از ایران ممکن است در دسترس نباشد. تفکیک رسته/MCC و فهرست پذیرنده در گزارش عمومی نیست.",
       "expectedPeriod": "1405-08",
       "expectedPeriodLabel": "آبان ۱۴۰۵",
-      "publicationState": "due",
+      "publicationState": "waiting",
       "lastProbe": {
         "url": "https://shaparak.ir",
-        "at": "2026-12-18T11:31:57.461Z",
+        "at": "2026-12-25T12:30:39.614Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -227,12 +227,12 @@
       "licenseNote": "مستند عمومی اصطلاحات شاپرک.",
       "howWeUse": "مرجع معنایی واژه‌های پذیرنده و پایانه؛ هیچ رقم KPI از این صفحه خوانده نمی‌شود.",
       "limitation": "استاندارد رسمی «ماتریس BCG اصناف» در این سند وجود ندارد.",
-      "expectedPeriod": "1405-09",
-      "expectedPeriodLabel": "آذر ۱۴۰۵",
+      "expectedPeriod": "1405-10",
+      "expectedPeriodLabel": "دی ۱۴۰۵",
       "publicationState": "current",
       "lastProbe": {
         "url": "https://www.shaparak.ir/docs/terms",
-        "at": "2026-12-18T11:32:07.956Z",
+        "at": "2026-12-25T12:30:50.108Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -270,12 +270,12 @@
       "licenseNote": "کد چهاررقمی متعارف پذیرندگی.",
       "howWeUse": "هر رسته در طبقه‌بندی داخلی یک MCC پیش‌فرض دارد تا به سوییچ پذیرندگی نگاشت شود.",
       "limitation": "MCC رسته‌ها از استاندارد پذیرندگی است نه از فایل ماهانه شاپرک؛ جدول عملیاتی PSP بانک باید جایگزین شود.",
-      "expectedPeriod": "1405-09",
-      "expectedPeriodLabel": "آذر ۱۴۰۵",
+      "expectedPeriod": "1405-10",
+      "expectedPeriodLabel": "دی ۱۴۰۵",
       "publicationState": "current",
       "lastProbe": {
         "url": "https://www.shaparak.ir",
-        "at": "2026-12-18T11:32:18.449Z",
+        "at": "2026-12-25T12:31:00.603Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -322,29 +322,29 @@
       "licenseNote": "بخشنامه عمومی کارمزد؛ باید با ابلاغیه جاری تطبیق شود.",
       "howWeUse": "فرمول کارمزد مدل دقیقاً همان پلکان اعلام‌شده است و در کاتالوگ به‌صورت فرض نسخه‌بندی‌شده ذخیره می‌شود. تغییر بخشنامه → هشدار بازبینی انسانی.",
       "limitation": "نانوایی و سوپرمارکت معاف‌اند و بانک پذیرنده می‌پردازد. سهم بانک/PSP در قرارداد ممکن است با سقف اعلامی متفاوت باشد.",
-      "expectedPeriod": "1405-09",
-      "expectedPeriodLabel": "آذر ۱۴۰۵",
+      "expectedPeriod": "1405-10",
+      "expectedPeriodLabel": "دی ۱۴۰۵",
       "publicationState": "current",
       "lastProbe": {
         "url": "https://www.cbi.ir",
-        "at": "2026-12-18T11:32:28.942Z",
+        "at": "2026-12-25T12:31:11.097Z",
         "status": "ok",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8",
         "etag": null,
         "lastModified": null,
-        "hash": "4779b3a0c947b9a9",
+        "hash": "1dc5acad7ac8d34e",
         "title": "صفحه نخست",
-        "bytes": 90170,
+        "bytes": 90268,
         "signals": [
           "گزارش اقتصادی",
           "بخشنامه"
         ],
         "error": null
       },
-      "previousHash": "b2af645020124423",
+      "previousHash": "4779b3a0c947b9a9",
       "pendingHumanReview": true,
-      "reviewReason": "اثرانگشت صفحه از b2af645020124423 به 4779b3a0c947b9a9 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
+      "reviewReason": "اثرانگشت صفحه از 4779b3a0c947b9a9 به 1dc5acad7ac8d34e تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
     },
     {
       "id": "cbi-reserve-lending",
@@ -369,27 +369,27 @@
       "licenseNote": "مفروض مدل خزانه‌داری؛ نه نرخ قطعی هر بانک.",
       "howWeUse": "حاشیه رسوب = مانده × (نرخ تسهیلات − سپرده قانونی) ÷ ۱۲. مقادیر پیش‌فرض ۲۳٪ و ۱۳٪ هستند.",
       "limitation": "نرخ تمام‌شده منابع هر بانک متفاوت است و باید از خزانه‌داری خوانده شود.",
-      "expectedPeriod": "1405-09",
-      "expectedPeriodLabel": "آذر ۱۴۰۵",
+      "expectedPeriod": "1405-10",
+      "expectedPeriodLabel": "دی ۱۴۰۵",
       "publicationState": "current",
       "lastProbe": {
         "url": "https://www.cbi.ir",
-        "at": "2026-12-18T11:32:32.057Z",
+        "at": "2026-12-25T12:31:17.546Z",
         "status": "ok",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8",
         "etag": null,
         "lastModified": null,
-        "hash": "d81ddfe537b2c435",
+        "hash": "bd66ea2c603d684c",
         "title": "صفحه نخست",
-        "bytes": 90170,
+        "bytes": 90268,
         "signals": [
           "گزارش اقتصادی",
           "بخشنامه"
         ],
         "error": null
       },
-      "previousHash": "a3eb51bfd4e2ffe3",
+      "previousHash": "d81ddfe537b2c435",
       "pendingHumanReview": false,
       "reviewReason": null
     },
@@ -428,7 +428,7 @@
       "publicationState": "current",
       "lastProbe": {
         "url": "https://tax.gov.ir",
-        "at": "2026-12-18T11:32:42.544Z",
+        "at": "2026-12-25T12:31:28.269Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -467,12 +467,12 @@
       "licenseNote": "طبقه‌بندی عمومی فعالیت اقتصادی.",
       "howWeUse": "کد ISIC رسته را به گروه اصلی صنف وصل می‌کند.",
       "limitation": "نسخه ISIC مورد استفاده بانک باید با پرونده مالیاتی هم‌خوان باشد.",
-      "expectedPeriod": "1405-09",
-      "expectedPeriodLabel": "آذر ۱۴۰۵",
+      "expectedPeriod": "1405-10",
+      "expectedPeriodLabel": "دی ۱۴۰۵",
       "publicationState": "current",
       "lastProbe": {
         "url": "https://www.amar.org.ir",
-        "at": "2026-12-18T11:32:53.037Z",
+        "at": "2026-12-25T12:31:38.765Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -511,12 +511,12 @@
       "licenseNote": "طبقه‌بندی صنفی عمومی.",
       "howWeUse": "عنوان رسته‌ها با ادبیات اتاق اصناف هم‌خوان شده است تا شعبه همان زبانی را ببیند که جواز کسب دارد.",
       "limitation": "اتاق استانی ممکن است زیررسته محلی داشته باشد. شمار واحد صنفی در نقل‌های عمومی متناقض است (صمت ۱۴۰۰ در برابر نقل ۱۴۰۵ اتاق) و به‌عنوان KPI جاری استفاده نمی‌شود.",
-      "expectedPeriod": "1405-09",
-      "expectedPeriodLabel": "آذر ۱۴۰۵",
+      "expectedPeriod": "1405-10",
+      "expectedPeriodLabel": "دی ۱۴۰۵",
       "publicationState": "current",
       "lastProbe": {
         "url": "https://www.iranianasnaf.ir",
-        "at": "2026-12-18T11:32:53.880Z",
+        "at": "2026-12-25T12:31:39.806Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -557,12 +557,12 @@
       "licenseNote": "وضعیت اتصال مودی؛ داده حساس.",
       "howWeUse": "در حالت بانک واقعی از استعلام اتصال پایانه به سامانه مؤدیان خوانده می‌شود. در حالت استاتیک پرچم کمپین رسته است نه وضعیت یک فروشگاه حقیقی.",
       "limitation": "این سامانه لاگین می‌خواهد و از GitHub واکشی نمی‌شود.",
-      "expectedPeriod": "1405-09",
-      "expectedPeriodLabel": "آذر ۱۴۰۵",
+      "expectedPeriod": "1405-10",
+      "expectedPeriodLabel": "دی ۱۴۰۵",
       "publicationState": "current",
       "lastProbe": {
         "url": "https://tax.gov.ir",
-        "at": "2026-12-18T11:33:14.525Z",
+        "at": "2026-12-25T12:32:00.756Z",
         "status": "unreachable",
         "httpStatus": null,
         "contentType": null,
@@ -604,12 +604,12 @@
       "licenseNote": "داده اختصاصی بانک؛ در حالت استاتیک با جمع شبکه شاپرک جایگزین شده نه با پرونده شعبه.",
       "howWeUse": "پس از بستن ماه باید از انبار داده بانک وارد شود. در GitHub Pages به‌جایش جمع ماهنامه شاپرک نمایش داده می‌شود — نه تراکنش شعبه.",
       "limitation": "بدون DATABASE_URL هیچ رقم واقعی شعبه وارد سامانه نمی‌شود.",
-      "expectedPeriod": "1405-08",
-      "expectedPeriodLabel": "آبان ۱۴۰۵",
-      "publicationState": "current",
+      "expectedPeriod": "1405-09",
+      "expectedPeriodLabel": "آذر ۱۴۰۵",
+      "publicationState": "due",
       "lastProbe": {
         "url": "internal://bank/pos-metrics",
-        "at": "2026-12-18T11:33:25.018Z",
+        "at": "2026-12-25T12:32:11.248Z",
         "status": "skipped",
         "httpStatus": null,
         "contentType": null,
@@ -647,12 +647,12 @@
       "licenseNote": "داده اختصاصی بانک.",
       "howWeUse": "میانگین مانده روزانه حساب جاری در دوره گزارش.",
       "limitation": "در حالت استاتیک نمایش داده نمی‌شود؛ ساختن رسوب از روی الگوی رسته حذف شد.",
-      "expectedPeriod": "1405-08",
-      "expectedPeriodLabel": "آبان ۱۴۰۵",
-      "publicationState": "current",
+      "expectedPeriod": "1405-09",
+      "expectedPeriodLabel": "آذر ۱۴۰۵",
+      "publicationState": "due",
       "lastProbe": {
         "url": "internal://bank/casa-float",
-        "at": "2026-12-18T11:33:25.018Z",
+        "at": "2026-12-25T12:32:11.248Z",
         "status": "skipped",
         "httpStatus": null,
         "contentType": null,
@@ -697,24 +697,24 @@
       "limitation": "خبر می‌تواند واحد را اشتباه کند؛ رقم وارد مدل نمی‌شود مگر با سازگاری MoM/YoY و ذکر شماره گزارش.",
       "expectedPeriod": "1405-08",
       "expectedPeriodLabel": "آبان ۱۴۰۵",
-      "publicationState": "due",
+      "publicationState": "waiting",
       "lastProbe": {
         "url": "https://www.ecoiran.com",
-        "at": "2026-12-18T11:33:25.018Z",
+        "at": "2026-12-25T12:32:11.248Z",
         "status": "ok",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8",
         "etag": null,
-        "lastModified": "Fri, 18 Dec 2026 11:32:29 +0000",
-        "hash": "98fd22df38b21b68",
+        "lastModified": "Fri, 25 Dec 2026 12:31:24 +0000",
+        "hash": "d585f3a1567d5d94",
         "title": "اکوایران | تصویر اقتصاد ایران",
-        "bytes": 531282,
+        "bytes": 530599,
         "signals": [],
         "error": null
       },
-      "previousHash": "d8b893c45efc9d34",
+      "previousHash": "98fd22df38b21b68",
       "pendingHumanReview": true,
-      "reviewReason": "اثرانگشت صفحه از d8b893c45efc9d34 به 98fd22df38b21b68 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
+      "reviewReason": "اثرانگشت صفحه از 98fd22df38b21b68 به d585f3a1567d5d94 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
     }
   ],
   "taxonomy": [
@@ -1164,6 +1164,20 @@
   },
   "changelog": [
     {
+      "at": "2026-12-25T12:32:14.274Z",
+      "jalali": "۴ دی ۱۴۰۵",
+      "kind": "review",
+      "title": "پلکان کارمزد خرید کارتی بانک مرکزی",
+      "detail": "اثرانگشت صفحه از 4779b3a0c947b9a9 به 1dc5acad7ac8d34e تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
+    },
+    {
+      "at": "2026-12-25T12:32:14.274Z",
+      "jalali": "۴ دی ۱۴۰۵",
+      "kind": "review",
+      "title": "آینه خبری کشف انتشار گزارش شاپرک",
+      "detail": "اثرانگشت صفحه از 98fd22df38b21b68 به d585f3a1567d5d94 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
+    },
+    {
       "at": "2026-12-18T11:33:30.421Z",
       "jalali": "۲۷ آذر ۱۴۰۵",
       "kind": "review",
@@ -1232,20 +1246,6 @@
       "kind": "review",
       "title": "آینه خبری کشف انتشار گزارش شاپرک",
       "detail": "اثرانگشت صفحه از ba5c86e362aa3fe6 به d8039e2d1f0f5cab تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
-    },
-    {
-      "at": "2026-11-18T14:28:32.332Z",
-      "jalali": "۲۷ آبان ۱۴۰۵",
-      "kind": "review",
-      "title": "پلکان کارمزد خرید کارتی بانک مرکزی",
-      "detail": "اثرانگشت صفحه از 7a9973eda9a6bddd به c65242cec047b1af تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
-    },
-    {
-      "at": "2026-11-18T14:28:32.332Z",
-      "jalali": "۲۷ آبان ۱۴۰۵",
-      "kind": "review",
-      "title": "آینه خبری کشف انتشار گزارش شاپرک",
-      "detail": "اثرانگشت صفحه از fefc010f57fa676a به ba5c86e362aa3fe6 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
     }
   ],
   "alerts": [
@@ -1259,22 +1259,22 @@
       "code": "REVIEW_cbi-pos-fee",
       "severity": "warning",
       "title": "بازبینی انسانی: پلکان کارمزد خرید کارتی بانک مرکزی",
-      "detail": "اثرانگشت صفحه از b2af645020124423 به 4779b3a0c947b9a9 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
+      "detail": "اثرانگشت صفحه از 4779b3a0c947b9a9 به 1dc5acad7ac8d34e تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
     },
     {
       "code": "REVIEW_shaparak-news-mirror",
       "severity": "warning",
       "title": "بازبینی انسانی: آینه خبری کشف انتشار گزارش شاپرک",
-      "detail": "اثرانگشت صفحه از d8b893c45efc9d34 به 98fd22df38b21b68 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
+      "detail": "اثرانگشت صفحه از 98fd22df38b21b68 به d585f3a1567d5d94 تغییر کرده است. ارقام مدل خودکار عوض نشد؛ بازبینی کنید."
     },
     {
       "code": "PUBLICATION_WINDOW_OPEN",
       "severity": "info",
       "title": "پنجره واکشی ماهانه باز است",
-      "detail": "گزارش اقتصادی ماهانه شاپرک (آبان ۱۴۰۵)؛ آینه خبری کشف انتشار گزارش شاپرک (آبان ۱۴۰۵)"
+      "detail": "پایش ماهانه پایانه و تراکنش شعبه (آذر ۱۴۰۵)؛ مانده روزانه حساب جاری پذیرنده (CASA) (آذر ۱۴۰۵)"
     }
   ],
-  "generatedAt": "2026-12-18T11:33:30.421Z",
-  "jalaliGenerated": "۲۷ آذر ۱۴۰۵",
-  "contentFingerprint": "GBI-ΠBank-1.8.0::1405-05::0.23::0.0002::shaparak-monthly:unreachable:due|shaparak-terms:unreachable:current|shaparak-mcc:unreachable:current|cbi-pos-fee:4779b3a0c947b9a9:current|cbi-reserve-lending:d81ddfe537b2c435:current|inta-coefficients:unreachable:current|isic-amar:unreachable:current|chamber-guilds:unreachable:current|tax-moodian:unreachable:current|bank-internal-pos:skipped:current|bank-casa-float:skipped:current|shaparak-news-mirror:98fd22df38b21b68:due::مرداد ۱۴۰۵: رشد مبلغ شبکه شاپرک"
+  "generatedAt": "2026-12-25T12:32:14.274Z",
+  "jalaliGenerated": "۴ دی ۱۴۰۵",
+  "contentFingerprint": "GBI-ΠBank-1.8.0::1405-05::0.23::0.0002::shaparak-monthly:unreachable:waiting|shaparak-terms:unreachable:current|shaparak-mcc:unreachable:current|cbi-pos-fee:1dc5acad7ac8d34e:current|cbi-reserve-lending:bd66ea2c603d684c:current|inta-coefficients:unreachable:current|isic-amar:unreachable:current|chamber-guilds:unreachable:current|tax-moodian:unreachable:current|bank-internal-pos:skipped:due|bank-casa-float:skipped:due|shaparak-news-mirror:d585f3a1567d5d94:waiting::مرداد ۱۴۰۵: رشد مبلغ شبکه شاپرک"
 }
